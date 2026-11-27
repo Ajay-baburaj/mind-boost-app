@@ -2,6 +2,8 @@
 
 MindBoost is an offline Flutter app for short brain games, a daily 30-minute workout, and seven daily habits. It opens directly to your dashboard. All exercises, artwork, typefaces, and saved data are local.
 
+MindBoost is fully vibe coded.
+
 <img src="docs/dashboard.png" alt="MindBoost home dashboard on a phone-sized screen" width="300">
 
 ## Run the app
